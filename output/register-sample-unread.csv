@@ -1,0 +1,13 @@
+row_no,entered_by,venue,court,date,time,outcome,reason
+914,rau.desk,RAU,Badminton,19 Dec,6pm-7pm,UNKNOWN_PITCH,Confirm the venue and court with the desk.
+915,rau.desk,RAU,Cricket,31 Nov,6-7 pm,BAD_DATE,"Verify the date and any weekly schedule, including the end date."
+916,rau.desk,RAU,Cricket,23 Dec,6:30-7:30 pm,BAD_TIME,Confirm whole hours in a range of one to three hours.
+919,pl.desk,PL,Terrace,19-12-26,19-20,NEEDS_PHONE,Obtain a valid Indian mobile number.
+927,vn.desk2,VN,,19 Dec,6-7 pm,UNKNOWN_PITCH,Confirm the venue and court with the desk.
+928,vn.desk2,VN,Box 1,25/12/2026,11-12 am,BAD_TIME,Confirm whole hours in a range of one to three hours.
+931,vn.desk1,VN,Box 1,27/12/2026,5-6 pm,NEEDS_PHONE,Obtain a valid Indian mobile number.
+932,vn.desk1,VN,Box 2,12/19/2026,6-7 pm,BAD_DATE,"Verify the date and any weekly schedule, including the end date."
+933,owner,Bhawarkua,Box 1,19/12/2026,6-7 pm,UNKNOWN_PITCH,Confirm the venue and court with the desk.
+934,vn.desk1,VN,Box 2,28/12/2026,5-9 pm,BAD_TIME,Confirm whole hours in a range of one to three hours.
+940,rau.desk,RAU,Cricket,15 Feb,7pm-8pm,BAD_DATE,"Verify the date and any weekly schedule, including the end date."
+942,vn.desk2,VN,Box 1,24/12/2026,6-7 pm,BAD_DATE,"Verify the date and any weekly schedule, including the end date."

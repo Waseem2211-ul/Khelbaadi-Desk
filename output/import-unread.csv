@@ -1,0 +1,27 @@
+row_no,entered_by,venue,court,date,time,outcome,reason
+367,vn.desk2,vijaynagar,Box-1,02/01/2027,7-6 pm,BAD_TIME,Confirm whole hours in a range of one to three hours.
+381,rau.desk,Rau,5s,32/12/2026,5pm-6pm,BAD_DATE,"Verify the date and any weekly schedule, including the end date."
+383,vn.desk2,VN,,09/01/2027,5-6 pm,UNKNOWN_PITCH,Confirm the venue and court with the desk.
+386,pl.desk,PL,Terrace,30 Feb,20-21,BAD_DATE,"Verify the date and any weekly schedule, including the end date."
+391,vn.desk1,Vijay Nagar,box1,02/01/2027,8pm-10pm,NEEDS_PHONE,Obtain a valid Indian mobile number.
+399,vn.desk2,VN,Cricket 2,15 Mar,09:00-10:00,BAD_DATE,"Verify the date and any weekly schedule, including the end date."
+403,rau.desk,RAU,Badminton,4 Jan,9pm-10pm,UNKNOWN_PITCH,Confirm the venue and court with the desk.
+424,rau.desk,Rau,Box,2-Jan-27,9pm-1am,BAD_TIME,Confirm whole hours in a range of one to three hours.
+425,vn.desk1,VN,Box 3,15/12/2026,12-1 pm,UNKNOWN_PITCH,Confirm the venue and court with the desk.
+429,owner,vijaynagar,Cricket 1,31/12/2026,7-8 am,NEEDS_PHONE,Obtain a valid Indian mobile number.
+433,vn.desk2,Bhawarkua,Box 1,20/01/2027,06:00-07:00,UNKNOWN_PITCH,Confirm the venue and court with the desk.
+435,vn.desk1,VN,Box-2,12/01/27,21:00-22:00,NEEDS_PHONE,Obtain a valid Indian mobile number.
+449,pl.desk,PL,rooftop,2026-12-16,07:00-08:00,NEEDS_PHONE,Obtain a valid Indian mobile number.
+452,rau.desk,RAU,cricket,30 Dec,9pm-10pm,NEEDS_PHONE,Obtain a valid Indian mobile number.
+454,vn.desk1,vijaynagar,Box-1,28/12/2026,5-6 pm,NEEDS_PHONE,Obtain a valid Indian mobile number.
+456,rau.desk,Rau,Football,4-Jan-27,5-9 pm,BAD_TIME,Confirm whole hours in a range of one to three hours.
+470,pl.desk,Palasia,,2027-01-07,evening,BAD_TIME,Confirm whole hours in a range of one to three hours.
+476,vn.desk2,Vijay Nagar,Cricket 1,09/01/2027,6:30-7:30 pm,BAD_TIME,Confirm whole hours in a range of one to three hours.
+478,pl.desk,PL,Turf 2,2027-01-24,22-23,UNKNOWN_PITCH,Confirm the venue and court with the desk.
+489,pl.desk,Palasia,rooftop,02-01-27,18:15-19:15,BAD_TIME,Confirm whole hours in a range of one to three hours.
+501,pl.desk,PL,Terrace,12/28/2026,19-20,BAD_DATE,"Verify the date and any weekly schedule, including the end date."
+509,rau.desk,Rau,cricket,9-Jan-27,7pm,NEEDS_PHONE,Obtain a valid Indian mobile number.
+517,pl.desk,PL,,Sat,18:00-19:00,BAD_DATE,"Verify the date and any weekly schedule, including the end date."
+518,vn.desk1,VN,Box 2,10/01/2027,8am-9am,NEEDS_PHONE,Obtain a valid Indian mobile number.
+519,vn.desk1,VN,Cricket 1,22/01/2027,11-12 am,BAD_TIME,Confirm whole hours in a range of one to three hours.
+522,rau.desk,RAU,Box,31/11/2026,6pm-7pm,BAD_DATE,"Verify the date and any weekly schedule, including the end date."

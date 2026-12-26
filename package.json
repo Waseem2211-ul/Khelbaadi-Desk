@@ -12,6 +12,7 @@
     "demo": "node --disable-warning=ExperimentalWarning server.js --now=2026-12-19T18:20:00+05:30",
     "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
     "import": "node --disable-warning=ExperimentalWarning tools/import-register.js",
-    "capture": "node --disable-warning=ExperimentalWarning tools/capture-sheet.js"
+    "capture": "node --disable-warning=ExperimentalWarning tools/capture-sheet.js",
+    "review": "node --disable-warning=ExperimentalWarning tools/review.js"
   }
 }
