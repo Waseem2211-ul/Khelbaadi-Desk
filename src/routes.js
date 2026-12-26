@@ -1,10 +1,12 @@
 // The HTTP API. The contract is in docs/desk-rules.md section D6.
+import { istParts } from './ist.js';
 import { clock } from './clock.js';
 import { readJson, sendJson } from './http.js';
 import { addPayment, daySheet, setCheckin } from './desk.js';
 import { venues } from './venues.js';
 
 export function registerRoutes(router) {
+  router.get('/api/desk/clock', ({ res }) => sendJson(res, 200, istParts(clock.now())));
   router.get('/api/health', ({ res }) => sendJson(res, 200, { ok: true }));
 
   router.get('/api/venues', ({ res }) => {
