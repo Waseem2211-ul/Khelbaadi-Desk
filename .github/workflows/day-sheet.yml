@@ -1,0 +1,33 @@
+name: Day sheet preview
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/day-sheet.yml'
+      - 'public/**'
+      - 'src/**'
+      - 'tools/capture-sheet.js'
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the rendered day sheet in Chrome and capture both layouts
+        run: npm run capture
+      - uses: actions/upload-artifact@v4
+        with:
+          name: day-sheet
+          path: |
+            docs/day-sheet-VN-2026-12-19.png
+            docs/day-sheet-VN-2026-12-19.pdf
+          if-no-files-found: error
+          retention-days: 7
